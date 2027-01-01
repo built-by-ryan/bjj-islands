@@ -17,7 +17,7 @@ h1,h2,h3,p{margin:0}[hidden]{display:none!important}
 .shore{fill:var(--land);stroke:#3bb0da;stroke-width:1.8}.hill{fill:var(--land2);opacity:.75}
 .fam .shore{fill:#0e4a4d;stroke:#48c3ae}.fam .hill{fill:#1a6a63}
 .isle.on .shore,.isle:focus-visible .shore{stroke:var(--gold);stroke-width:2.6}
-.isle text{pointer-events:none;text-anchor:middle;paint-order:stroke;stroke:#020a11;stroke-linejoin:round}.nm{fill:#fff;font-weight:650}.isle.on .nm{fill:var(--gold)}.ct{fill:#c8e5ef}
+.tag{pointer-events:none;transition:transform .9s cubic-bezier(.3,.7,.2,1),opacity .6s}.tag text{text-anchor:middle;paint-order:stroke;stroke:#020a11;stroke-linejoin:round}.nm{fill:#fff;font-weight:650}.tag.on .nm{fill:var(--gold)}.ct{fill:#c8e5ef}
 .way path{fill:none;stroke:var(--cyan);opacity:.75;stroke-linecap:round}.way .tip{fill:var(--cyan);stroke:none}.way.far{opacity:.25}.way.hot path{stroke:var(--gold);opacity:1}.way.hot .tip{fill:var(--gold)}
 .way.new .path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .7s .6s ease forwards}.way.new .tip{opacity:0;animation:show .2s 1.25s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes show{to{opacity:.85}}
@@ -83,3 +83,4 @@ input:focus,textarea:focus{outline:none;border-color:var(--cyan)}
 .demo .b{display:grid;place-items:center}.grades .b{padding:6px 4px;min-height:60px;line-height:1.25}.three{margin:0}.note1 .b{padding:0 16px}
 .tp{position:absolute;right:16px;top:6px;display:grid;place-items:center;z-index:3}.saybar{position:absolute;left:14px;right:14px;top:4px;background:var(--gold);color:var(--ink);border-radius:13px;padding:12px 14px;font-weight:620;z-index:3;animation:inn .25s}.ring{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round}
 .form1{position:absolute;left:0;right:0;bottom:0;background:#051b28;border-top:1px solid var(--line);border-radius:20px 20px 0 0;padding:16px 18px;display:grid;gap:9px;z-index:3;animation:up .3s cubic-bezier(.2,.8,.2,1)}.form1 b{font-size:20px}.form1 textarea{min-height:64px}.form1 .b{display:grid;place-items:center;pointer-events:none}.sentbar{position:absolute;left:50%;top:8px;transform:translateX(-50%);background:#eefaff;color:#04151f;font-weight:600;border-radius:12px;padding:11px 16px;white-space:nowrap;z-index:3}
+.saidbar{position:absolute;left:24px;right:24px;top:8px;background:#0b3247;border:1px solid var(--line);border-radius:14px;padding:11px 15px;font-weight:600;z-index:3;animation:inn .3s;transition:transform .5s,opacity .5s}.saidbar small{display:block;font-weight:400;color:var(--soft);font-size:14px}.saidbar.gone{transform:translate(-25%,60%) scale(.3);opacity:0}
